@@ -1,3 +1,11 @@
+<!-- unleashedapi -->
+<p align="center">
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=Creality-K1-Bootscreen-Creator">
+    <img src="https://raw.githubusercontent.com/StonedModder/unleashedapi/main/assets/banner.png" alt="UnleashedAPI — uncensored OpenAI-compatible AI API. Free to start." width="100%">
+  </a><br>
+  Drop-in OpenAI-compatible endpoint. <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=Creality-K1-Bootscreen-Creator"><strong>UnleashedAPI</strong></a> — uncensored models, free to start.
+</p>
+
 # Creality K1 Bootscreen Creator
  Create bootscreens for your creality K1 from either a youtube video, or gif all from within the same application! 
 
